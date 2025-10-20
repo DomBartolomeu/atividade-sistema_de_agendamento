@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Agendamento</title>
+</head>
+
+<body>
+    <main>
+        <form action="" id="FormAgendamento">
+            <h1>Agendamento</h1>
+
+            <label for="nome">Nome do paciente</label>
+            <input type="text" id="nome" required>
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" required>
+
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" required>
+
+            <label for="idade">Idade</label>
+            <input type="number" id="idade" required>
+
+            <label for="dataconsul">Data da consulta</label>
+            <input type="date" id="data" required>
+
+            <label for="horario">Horário</label>
+            <input type="time" id="hora" required>
+
+            <label for="especialidade">Especialidade</label>
+            <select name="especialidade" id="especialidade" required>
+                <option selected disabled value="">Selecione uma Especialidade</option>
+                <option value="geral">Clínica Geral</option>
+                <option value="pediatria">Pediatria</option>
+                <option value="odontologia">Odontologia</option>
+                <option value="ortopedia">Ortopedia</option>
+                <option value="oftalmologia">Oftalmologia</option>
+                <option value="endocrinologia">Endocrinologia</option>
+                <option value="radiologia">Radiologia</option>
+            </select>
+
+            <label for="conveniado">Conveniado?</label>
+            <input type="radio" name="convenio" id="sim" value="sim" required>Sim
+            <input type="radio" name="convenio" id="nao" value="não" required>Não
+
+            <label for="servicos">Serviços adicionais</label>
+            <input type="checkbox" name="servico" id="preferencial" value="preferencial">Atendimento preferencial
+            <input type="checkbox" name="servico" id="atestado" value="atestado">Atestado Digital
+            <input type="checkbox" name="servico" id="receita" value="receita"> Enviar Receita por E-mail
+            <input type="checkbox" name="servico" id="teleconsulta" value="teleconsulta">Teleconsulta
+            <input type="checkbox" name="servico" id="retorno" value="retorno">Retorno
+
+            <label for="medico">Médico Responsável</label>
+            <select name="medico" id="medico" required>
+                <option selected disabled value="">Selecione um Médico</option>
+                <option value="Lucas">Dr.Lucas Gabriel</option>
+                <option value="Luiz">Dr.Luiz Ricardo</option>
+                <option value="Ana">Dr.Ana Beatriz</option>
+                <option value="Micaela">Dr.Micaela Montalvão</option>
+                <option value="Raul">Dr.Raul Antunes</option>
+            </select>
+
+            <label for="sintomas">sintomas relatados</label>
+            <textarea name="sintomas" id="sintomas" rows="10" cols="50" placeholder="Informe os principais sintomas do paciente" required></textarea>
+
+            <button type="submit" id="btnSalvar" onclick="Agendar(event)">Salvar</button>
+        </form>
+    </main>
+    <script src="main.js"></script>
+</body>
+
+</html>

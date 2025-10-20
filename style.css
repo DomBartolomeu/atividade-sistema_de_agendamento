@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-image: url('assents/fundo_do_site.jpg');
+}  
+
+form {
+  background-color: rgba(255, 255, 255, 0.95);
+  width: 600px;
+  margin: 80px auto;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+  gap: 10px;
+}   
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333;
+  font-size: 19px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+input[type="password"],
+select,
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  margin-bottom: 20px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  margin: 10px;
+  transform: scale(1.5);
+}
+
+.radio-group,
+.checkbox-group {
+  margin-bottom: 20px;
+}
+
+.radio-group label,
+.checkbox-group label {
+  display: inline-block;
+  margin: 20px;
+  font-weight: normal;
+}
+
+textarea {
+  resize: none;
+  width: 580px;
+  height: 270px;
+  border-radius: 8px;
+}
+
+button {
+  background-color: #0288d1;
+  color: white;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  width: 100%;
+}
